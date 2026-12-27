@@ -22,7 +22,7 @@ IT Governance · InfoSec (GRC) · IT Planning PM · AI Governance
 
 | 저장소 | 내용 | 상태 |
 | :--- | :--- | :--- |
-| `enterprise-ai-governance-kit` | 사내 생성형 AI 도입 검토, 보안·자료 입력 기준, 승인 흐름, 부서별 비용 정산 가이드 | 준비 중 |
+| [`enterprise-ai-governance-kit`](https://github.com/nkplace123/enterprise-ai-governance-kit) | 사내 생성형 AI 도입 검토, 보안·자료 입력 기준, 승인 흐름, 부서별 비용 정산 가이드 | 공개 |
 | `itgc-iam-compliance-playbook` | ITGC 증적 체크리스트, 퇴직·이동 계정 회수 흐름, 정보보호공시·TISAX 연간 준비 템플릿 | 준비 중 |
 | `it-pm-sla-toolkit` | 발주처 PM 요구사항 정의·데이터 검수(QA) 양식, IT 인프라 유지보수 SLA 표준 항목, 라이선스·예산 관리 시트 | 준비 중 |
 | `it-ops-automation-tools` | 계약·SSL 만료 추적, 퇴직자 미회수 계정 대조, 라이선스 비용 배분 등 더미 데이터 기반 운영 자동화 도구 | 준비 중 |
